@@ -28,3 +28,7 @@
 .legal-group h3{width:100%;margin:0;font-size:16px;line-height:1.45;letter-spacing:-.02em}
 @media(max-width:720px){.footer-legal{grid-template-columns:1fr;gap:18px;padding-block:28px}.footer-legal .kicker{margin:0}.legal-group{column-gap:20px}.app-grid{grid-template-columns:minmax(0,1fr);gap:18px}.app-card{padding:26px}.app-card h3{font-size:22px}.app-card-heading{gap:16px}.app-icon,.app-card-mark{width:68px;height:68px;border-radius:17px}}
 @media(max-width:360px){.app-card{padding:22px}.app-card-heading{align-items:flex-start;flex-direction:column}}
+.homepage .footer-nav,.truth-or-dare-document .footer-nav{flex-wrap:wrap;gap:12px 20px}
+.truth-or-dare-document .doc-layout,.truth-or-dare-document .doc-contents{min-width:0}
+.truth-or-dare-document .doc-contents p,.truth-or-dare-document .doc-contents li{font-size:16px}
+.truth-or-dare-document .doc-intro .kicker{overflow-wrap:anywhere;line-height:1.6}
