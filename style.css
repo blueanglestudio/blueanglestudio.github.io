@@ -8,3 +8,23 @@
 @media(max-width:720px){.shell{width:calc(100% - 36px)}.nav-inner{min-height:78px;flex-wrap:wrap;padding:12px 0;gap:10px}.brand-symbol{width:39px;height:39px}.brand-name{font-size:15px}.main-nav{order:3;flex-basis:100%;gap:22px;overflow:auto;justify-content:flex-start;padding:8px 0 2px}.main-nav a{font-size:12px;white-space:nowrap}.header-contact{margin-left:auto;font-size:11px;padding:9px 15px;min-height:37px}.hero-grid{display:flex;flex-direction:column;align-items:stretch;min-height:unset;padding-top:43px;padding-bottom:10px}.hero-copy{padding:0}.hero-copy h1{font-size:clamp(41px,10vw,60px)}.hero-desc{font-size:15px}.hero-visual{height:auto;max-height:470px;overflow:hidden;justify-content:center;margin-top:10px}.hero-visual img{width:100%;max-width:530px}.apps-panel{grid-template-columns:1fr;border-radius:28px}.apps-copy{padding:34px 28px 10px}.apps-copy h2{font-size:34px}.apps-art{height:230px;min-height:230px;max-width:440px;width:100%;justify-self:center}.art-card{width:130px;height:170px}.art-card-back{left:23%;top:30px}.art-card-front{left:55%;top:15px}.about-section{grid-template-columns:1fr;padding-block:75px;gap:40px}.support-section{padding-bottom:55px}.support-panel{padding:28px 22px;border-radius:27px}.support-intro h2{font-size:34px}.quick-links{grid-template-columns:1fr 1fr}.footer-inner{gap:20px}.footer-nav{order:3;width:100%;justify-content:flex-start}.copyright{margin-left:auto}.doc-intro{padding:50px 0}.doc-intro h1{font-size:49px}.doc-layout{grid-template-columns:1fr;gap:0;padding-top:30px}.doc-sidebar{position:static;max-height:none;display:flex;overflow:auto;padding:0 0 12px;border-bottom:1px solid var(--edge);gap:5px}.doc-toc-title{display:none}.doc-sidebar a{flex:none;white-space:nowrap}.doc-contents h2{font-size:23px}.store-help-grid{grid-template-columns:1fr}.section-head h2{font-size:29px}.support-contact{flex-direction:column;align-items:flex-start}}
 @media(max-width:470px){.quick-links{grid-template-columns:1fr}.footer-nav{gap:18px}.footer-nav a{font-size:11px}.footer-brand .brand-symbol{width:31px;height:31px}.copyright{margin-left:0}.hero-visual{margin-top:0}.hero-visual img{width:112%}.about-copy>p:not(.kicker){font-size:15px}.belief-icon{width:54px;height:54px}.art-card-back{left:19%}.art-card-front{left:52%}.support-contact .btn{font-size:12px;padding-inline:16px}.doc-intro h1{font-size:43px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Application cards extend the existing Apps panel and brand tokens. */
+.app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.app-card{min-width:0;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--edge);border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+.app-card-heading{display:flex;align-items:center;gap:20px;min-height:80px}
+.app-card h3{margin:0;font-size:24px;line-height:1.25;letter-spacing:-.04em}
+.app-icon,.app-card-mark{width:80px;height:80px;flex:none;border-radius:20px;object-fit:contain}
+.app-card-mark{display:grid;place-items:center;background:var(--blue-soft);color:var(--blue)}
+.app-card-heading h3{min-width:0;overflow-wrap:break-word}
+.app-card-mark svg{width:40px;height:40px}
+.app-card p{font-size:16px;line-height:1.65;color:var(--sub);margin:22px 0 26px}
+.app-legal-links{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:auto;padding-top:15px;border-top:1px solid var(--edge)}
+.app-legal-links a,.legal-group a{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:700;color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.footer-legal{display:grid;grid-template-columns:auto 1fr 1fr;align-items:start;gap:24px 8%;padding-block:36px 26px;border-bottom:1px solid var(--edge);scroll-margin-top:28px}
+.footer-legal .kicker{margin:4px 0 0}
+.legal-group{display:flex;flex-wrap:wrap;gap:4px 24px}
+.legal-group h3{width:100%;margin:0;font-size:16px;line-height:1.45;letter-spacing:-.02em}
+@media(max-width:720px){.footer-legal{grid-template-columns:1fr;gap:18px;padding-block:28px}.footer-legal .kicker{margin:0}.legal-group{column-gap:20px}.app-grid{grid-template-columns:minmax(0,1fr);gap:18px}.app-card{padding:26px}.app-card h3{font-size:22px}.app-card-heading{gap:16px}.app-icon,.app-card-mark{width:68px;height:68px;border-radius:17px}}
+@media(max-width:360px){.app-card{padding:22px}.app-card-heading{align-items:flex-start;flex-direction:column}}
